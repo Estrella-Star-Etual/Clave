@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Estrella\\Clave\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A054AB51-13A2-4891-9136-3C3A69A04F5F}|Clave\\Clave.csproj|c:\\estrella\\clave\\clave\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A054AB51-13A2-4891-9136-3C3A69A04F5F}|Clave\\Clave.csproj|solutionrelative:clave\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A054AB51-13A2-4891-9136-3C3A69A04F5F}|Clave\\Clave.csproj|c:\\estrella\\clave\\clave\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A054AB51-13A2-4891-9136-3C3A69A04F5F}|Clave\\Clave.csproj|solutionrelative:clave\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A054AB51-13A2-4891-9136-3C3A69A04F5F}|Clave\\Clave.csproj|c:\\estrella\\clave\\clave\\clave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A054AB51-13A2-4891-9136-3C3A69A04F5F}|Clave\\Clave.csproj|solutionrelative:clave\\clave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Estrella\\Clave\\Clave\\Form1.cs",
+              "RelativeDocumentMoniker": "Clave\\Form1.cs",
+              "ToolTip": "C:\\Estrella\\Clave\\Clave\\Form1.cs",
+              "RelativeToolTip": "Clave\\Form1.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAvwC8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T01:23:57.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Clave.cs",
+              "DocumentMoniker": "C:\\Estrella\\Clave\\Clave\\Clave.cs",
+              "RelativeDocumentMoniker": "Clave\\Clave.cs",
+              "ToolTip": "C:\\Estrella\\Clave\\Clave\\Clave.cs",
+              "RelativeToolTip": "Clave\\Clave.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T01:03:54.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Estrella\\Clave\\Clave\\Form1.cs",
+              "RelativeDocumentMoniker": "Clave\\Form1.cs",
+              "ToolTip": "C:\\Estrella\\Clave\\Clave\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Clave\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T00:50:13.482Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

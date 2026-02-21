@@ -1,0 +1,16 @@
+C:\Estrella\Clave\Clave\bin\Debug\net8.0-windows\Clave.exe
+C:\Estrella\Clave\Clave\bin\Debug\net8.0-windows\Clave.deps.json
+C:\Estrella\Clave\Clave\bin\Debug\net8.0-windows\Clave.runtimeconfig.json
+C:\Estrella\Clave\Clave\bin\Debug\net8.0-windows\Clave.dll
+C:\Estrella\Clave\Clave\bin\Debug\net8.0-windows\Clave.pdb
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\Clave.Form1.resources
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\Clave.csproj.GenerateResource.cache
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\Clave.GeneratedMSBuildEditorConfig.editorconfig
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\Clave.AssemblyInfoInputs.cache
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\Clave.AssemblyInfo.cs
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\Clave.csproj.CoreCompileInputs.cache
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\Clave.dll
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\refint\Clave.dll
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\Clave.pdb
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\Clave.genruntimeconfig.cache
+C:\Estrella\Clave\Clave\obj\Debug\net8.0-windows\ref\Clave.dll
